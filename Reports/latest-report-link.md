@@ -1,3 +1,3 @@
 ## Latest Cucumber Cloud Report
 You can view the latest Cucumber Cloud report here:
-[https://reports.cucumber.io/reports/2a2873b5-a5dc-4c1e-b3d2-5dc21ab165c5](https://reports.cucumber.io/reports/2a2873b5-a5dc-4c1e-b3d2-5dc21ab165c5)
+[https://reports.cucumber.io/reports/cccedca2-47e2-4bd7-aff8-79dca08c8404](https://reports.cucumber.io/reports/cccedca2-47e2-4bd7-aff8-79dca08c8404)
